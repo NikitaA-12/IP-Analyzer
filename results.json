@@ -1,0 +1,210 @@
+{
+  "AnalysisDate": "2026-02-04T14:48:07.0262815Z",
+  "TotalIps": 11,
+  "Countries": [
+    {
+      "Country": "DE",
+      "Count": 3,
+      "Cities": [
+        "Frankfurt am Main",
+        "Falkenstein",
+        "Düsseldorf"
+      ]
+    },
+    {
+      "Country": "RU",
+      "Count": 2,
+      "Cities": [
+        "Rostov-na-Donu",
+        "Saint Petersburg"
+      ]
+    },
+    {
+      "Country": "CN",
+      "Count": 1,
+      "Cities": [
+        "Beijing"
+      ]
+    },
+    {
+      "Country": "US",
+      "Count": 1,
+      "Cities": [
+        "Boardman"
+      ]
+    },
+    {
+      "Country": "JP",
+      "Count": 1,
+      "Cities": [
+        "Iida"
+      ]
+    },
+    {
+      "Country": "GB",
+      "Count": 1,
+      "Cities": [
+        "London"
+      ]
+    },
+    {
+      "Country": "BR",
+      "Count": 1,
+      "Cities": [
+        "Casa Branca"
+      ]
+    },
+    {
+      "Country": "FR",
+      "Count": 1,
+      "Cities": [
+        "Paris"
+      ]
+    }
+  ],
+  "IpDetails": [
+    {
+      "ip": "133.242.187.19",
+      "country": "JP",
+      "city": "Iida",
+      "region": "Nagano",
+      "org": "AS7684 SAKURA Internet Inc.",
+      "hostname": "ik1-130-71765.vs.sakura.ne.jp",
+      "loc": "35.5196,137.8207",
+      "postal": "381-0204",
+      "timezone": "Asia/Tokyo",
+      "OriginalIp": "133.242.187.19",
+      "FetchedAt": "2026-02-04T14:22:46.2858463Z"
+    },
+    {
+      "ip": "138.201.95.12",
+      "country": "DE",
+      "city": "Falkenstein",
+      "region": "Saxony",
+      "org": "AS24940 Hetzner Online GmbH",
+      "hostname": "static.12.95.201.138.clients.your-server.de",
+      "loc": "50.4779,12.3713",
+      "postal": "08520",
+      "timezone": "Europe/Berlin",
+      "OriginalIp": "138.201.95.12",
+      "FetchedAt": "2026-02-04T14:22:45.1131354Z"
+    },
+    {
+      "ip": "177.72.34.90",
+      "country": "BR",
+      "city": "Casa Branca",
+      "region": "São Paulo",
+      "org": "AS262540 CBNET TELECOM EIRELI",
+      "hostname": "177-72-34-90.isp.nuvyontelecom.com.br",
+      "loc": "-21.7739,-47.0864",
+      "postal": "13700-000",
+      "timezone": "America/Sao_Paulo",
+      "OriginalIp": "177.72.34.90",
+      "FetchedAt": "2026-02-04T14:22:47.4122291Z"
+    },
+    {
+      "ip": "203.12.89.45",
+      "country": "CN",
+      "city": "Beijing",
+      "region": "Beijing",
+      "org": "AS63527 China Telecom Global Limited",
+      "hostname": null,
+      "loc": "39.9075,116.3972",
+      "postal": "100000",
+      "timezone": "Asia/Shanghai",
+      "OriginalIp": "203.12.89.45",
+      "FetchedAt": "2026-02-04T14:22:47.4463132Z"
+    },
+    {
+      "ip": "3.120.54.98",
+      "country": "DE",
+      "city": "Frankfurt am Main",
+      "region": "Hesse",
+      "org": "AS16509 Amazon.com, Inc.",
+      "hostname": "ec2-3-120-54-98.eu-central-1.compute.amazonaws.com",
+      "loc": "50.1155,8.6842",
+      "postal": "60306",
+      "timezone": "Europe/Berlin",
+      "OriginalIp": "3.120.54.98",
+      "FetchedAt": "2026-02-04T14:22:46.2785567Z"
+    },
+    {
+      "ip": "46.147.120.9",
+      "country": "RU",
+      "city": "Rostov-na-Donu",
+      "region": "Rostov",
+      "org": "AS57378 JSC \"ER-Telecom Holding\"",
+      "hostname": "46x147x120x9.static-business.rostov.ertelecom.ru",
+      "loc": "47.2200,39.7077",
+      "postal": "344000",
+      "timezone": "Europe/Moscow",
+      "OriginalIp": "46.147.120.9",
+      "FetchedAt": "2026-02-04T14:22:43.9489582Z"
+    },
+    {
+      "ip": "5.18.233.41",
+      "country": "RU",
+      "city": "Saint Petersburg",
+      "region": "St.-Petersburg",
+      "org": "AS41733 JSC \"ER-Telecom Holding\"",
+      "hostname": "5x18x233x41.static-business.spb.ertelecom.ru",
+      "loc": "59.9386,30.3141",
+      "postal": "195213",
+      "timezone": "Europe/Moscow",
+      "OriginalIp": "5.18.233.41",
+      "FetchedAt": "2026-02-04T14:22:43.9489731Z"
+    },
+    {
+      "ip": "51.158.102.66",
+      "country": "FR",
+      "city": "Paris",
+      "region": "Île-de-France",
+      "org": "AS12876 SCALEWAY S.A.S.",
+      "hostname": "66-102-158-51.instances.scw.cloud",
+      "loc": "48.8534,2.3488",
+      "postal": "75000",
+      "timezone": "Europe/Paris",
+      "OriginalIp": "51.158.102.66",
+      "FetchedAt": "2026-02-04T14:22:46.2629088Z"
+    },
+    {
+      "ip": "54.182.91.203",
+      "country": "US",
+      "city": "Boardman",
+      "region": "Oregon",
+      "org": "AS16509 Amazon.com, Inc.",
+      "hostname": null,
+      "loc": "45.8399,-119.7006",
+      "postal": "97818",
+      "timezone": "America/Los_Angeles",
+      "OriginalIp": "54.182.91.203",
+      "FetchedAt": "2026-02-04T14:22:45.1288176Z"
+    },
+    {
+      "ip": "89.163.214.77",
+      "country": "DE",
+      "city": "Düsseldorf",
+      "region": "North Rhine-Westphalia",
+      "org": "AS24961 WIIT AG",
+      "hostname": "srv20933.dus7.dedicated.server-hosting.expert",
+      "loc": "51.2230,6.7827",
+      "postal": "40212",
+      "timezone": "Europe/Berlin",
+      "OriginalIp": "89.163.214.77",
+      "FetchedAt": "2026-02-04T14:22:45.1201799Z"
+    },
+    {
+      "ip": "91.203.56.188",
+      "country": "GB",
+      "city": "London",
+      "region": "England",
+      "org": "AS44934 Arachsys Internet Services Ltd",
+      "hostname": null,
+      "loc": "51.5085,-0.1257",
+      "postal": "E1W",
+      "timezone": "Europe/London",
+      "OriginalIp": "91.203.56.188",
+      "FetchedAt": "2026-02-04T14:22:43.9489783Z"
+    }
+  ]
+}
